@@ -166,6 +166,8 @@ h2.in::after{width:72px}
 .proj,.stat,.skill{transition:transform .18s ease-out,box-shadow .3s,opacity .7s ease}
 .proj .cover img{will-change:translate}
 @media (prefers-reduced-motion:reduce){.js .rv,.js .tl article.rv,.js .skill.rv,.js .stat.rv,.js .proj.rv{transform:none!important;opacity:1!important}.mq{transform:none!important}}
+.js h2.rv{clip-path:none;transform:translateX(-64px);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.js h2.rv.in{clip-path:none;transform:none}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
